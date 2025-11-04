@@ -1,0 +1,45 @@
+{
+  "name": "whatsapp-message-normalizer",
+  "version": "1.0.0",
+  "description": "Universal WhatsApp message normalizer for Baileys and Whatsmeow proto formats",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build",
+    "dev": "ts-node examples/messages.ts"
+  },
+  "keywords": [
+    "whatsapp",
+    "baileys",
+    "whatsmeow",
+    "message",
+    "normalizer",
+    "serializer",
+    "proto",
+    "protobuf"
+  ],
+  "author": "Wender Teixeira",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/whatsapp-message-normalizer"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "devDependencies": {
+    "@types/long": "^4.0.2",
+    "@types/node": "^24.9.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "long": "^5.3.2"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
